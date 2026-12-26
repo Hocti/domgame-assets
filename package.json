@@ -1,0 +1,30 @@
+{
+	"name": "@hocti/domgame-assets",
+	"version": "0.1.0",
+	"description": "Manage shared game assets across scenes and streamed regions with Webdirlist and Pixi Assets",
+	"repository": "github:Hocti/domgame-assets",
+	"type": "module",
+	"license": "MIT",
+	"files": [
+		"dist",
+		"src"
+	],
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"development": "./src/index.ts",
+			"import": "./dist/index.js"
+		}
+	},
+	"scripts": {
+		"build": "tsc -p tsconfig.json",
+		"typecheck": "tsc -p tsconfig.json --noEmit",
+		"test": "node --test test/*.test.mjs"
+	},
+	"dependencies": {
+		"webdirlist": "^3.0.0"
+	},
+	"devDependencies": {
+		"typescript": "latest"
+	}
+}

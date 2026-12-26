@@ -1,0 +1,7 @@
+dist/
+node_modules/
+.turbo/
+tsconfig.base.json
+global.d.ts
+.prettierrc.json
+pnpm-lock.yaml
